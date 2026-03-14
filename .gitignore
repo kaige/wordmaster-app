@@ -1,0 +1,44 @@
+# HarmonyOS / DevEco Studio
+build/
+.hvigor/
+.idea/
+*.iml
+local.properties
+.DS_Store
+oh_modules/
+node_modules/
+
+# Build outputs
+*.hap
+*.app
+*.har
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Log files
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# User specific files
+.cxx/
+local.properties
+
+# HarmonyOS specific
+.claude/
+.hvigorwc/
+project.properties
+.gradlerc
+
+# Signing and certificates
+*.jks
+*.keystore
+*.pem
+*.p12
+*.cer

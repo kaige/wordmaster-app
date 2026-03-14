@@ -1,0 +1,84 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "WordMaster - HarmonyOS English Vocabulary Learning App"
+    },
+    {
+      "name": "ability_desc",
+      "value": "WordMaster Entry Ability"
+    },
+    {
+      "name": "ability_label",
+      "value": "WordMaster"
+    },
+    {
+      "name": "app_name",
+      "value": "WordMaster"
+    },
+    {
+      "name": "home",
+      "value": "首页"
+    },
+    {
+      "name": "learn",
+      "value": "学习"
+    },
+    {
+      "name": "quiz",
+      "value": "测试"
+    },
+    {
+      "name": "profile",
+      "value": "我的"
+    },
+    {
+      "name": "word_list",
+      "value": "词库"
+    },
+    {
+      "name": "start_learning",
+      "value": "开始学习"
+    },
+    {
+      "name": "know",
+      "value": "认识"
+    },
+    {
+      "name": "dont_know",
+      "value": "不认识"
+    },
+    {
+      "name": "next",
+      "value": "下一个"
+    },
+    {
+      "name": "correct",
+      "value": "正确"
+    },
+    {
+      "name": "wrong",
+      "value": "错误"
+    },
+    {
+      "name": "submit",
+      "value": "提交"
+    },
+    {
+      "name": "today_learned",
+      "value": "今日已学"
+    },
+    {
+      "name": "total_learned",
+      "value": "累计学习"
+    },
+    {
+      "name": "streak_days",
+      "value": "连续天数"
+    },
+    {
+      "name": "words",
+      "value": "个单词"
+    }
+  ]
+}

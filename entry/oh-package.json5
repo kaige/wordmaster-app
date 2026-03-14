@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "WordMaster entry module",
+  "main": "",
+  "author": "WordMaster Team",
+  "license": "MIT",
+  "dependencies": {}
+}

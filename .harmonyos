@@ -1,0 +1,4 @@
+# HarmonyOS Project Marker
+# This file marks this directory as a HarmonyOS project
+project.type=app
+api.version=12

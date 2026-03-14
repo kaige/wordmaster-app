@@ -1,0 +1,43 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\kzhan\\.ohos\\config\\default_wordmaster-app_j8l6GynJ-yIXa0lDZ6J8Y0d34Qo1gS_lYCZmLTXOi2o=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B260EBDE6F8EC72DB613A114755471FD5AA94687DD82219C9C5D3E13EC8233F4CE74C6612921F21",
+          "profile": "C:\\Users\\kzhan\\.ohos\\config\\default_wordmaster-app_j8l6GynJ-yIXa0lDZ6J8Y0d34Qo1gS_lYCZmLTXOi2o=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\kzhan\\.ohos\\config\\default_wordmaster-app_j8l6GynJ-yIXa0lDZ6J8Y0d34Qo1gS_lYCZmLTXOi2o=.p12",
+          "storePassword": "0000001B12D1CFD313A05EC6A8DFE46B0401E96FBB18D58AB751D790E420DB70AD23166AD4BB26D3D7B3B1"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": "6.0.1(21)",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "targetSdkVersion": "6.0.1(21)"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

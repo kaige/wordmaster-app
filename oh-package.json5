@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.0.1",
+  "name": "wordmaster-app",
+  "version": "1.0.0",
+  "description": "WordMaster - HarmonyOS English Vocabulary Learning App",
+  "main": "",
+  "author": "WordMaster Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.16"
+  }
+}

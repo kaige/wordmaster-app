@@ -1,0 +1,3 @@
+# HarmonyOS Module Marker
+# This file marks this directory as a HarmonyOS module
+module.type=appscope
